@@ -1,0 +1,19 @@
+# ffmpeg is fetched by get-ffmpeg.ps1, never committed (GPL, >100MB)
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+FFMPEG_LICENSE.txt
+.ffmpeg-download/
+
+# build output
+*.exe
+bin/
+obj/
+dist/
+publish/
+*.zip
+*.pdb
+
+# IDE
+.vs/
+*.user
